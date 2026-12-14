@@ -9,6 +9,12 @@ date it.
 
 Sections are `## [x.y.z] — YYYY-MM-DD`, newest first.
 
+## [0.11.0] — 2026-12-14
+
+### Changed
+
+- Built against botmaker-shared 0.13.0 (was 0.12.0).
+
 ## [0.10.0] — 2026-11-30
 
 ### Changed
